@@ -1,0 +1,21 @@
+# Sensitive / credentials
+credentials.json
+token.json
+
+# Raw captured data (class-specific, not for sharing)
+raw_*.json
+
+# Generated Excel outputs
+*.xlsx
+
+# Backup
+backup_working/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# macOS
+.DS_Store
